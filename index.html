@@ -1,37 +1,41 @@
-<!doctype html><html lang="zh"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>吉娜学习看板</title><style>
-:root{--bg:#070B12;--panel:rgba(18,26,40,.72);--line:rgba(84,214,255,.18);--cy:#54D6FF;--pu:#B36BFF;--tx:#DCE7F5;--dim:#7C8CA6}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,rgba(84,214,255,.16),transparent 60%),radial-gradient(900px 500px at 90% 0%,rgba(179,107,255,.14),transparent 55%),var(--bg);color:var(--tx);font:15px/1.6 -apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
-.wrap{max-width:1040px;margin:0 auto;padding:36px 20px 64px}
-h1{font-size:26px;margin:0 0 4px;letter-spacing:.5px}
-h1 em{font-style:normal;color:var(--cy)}
-.sub{color:var(--dim);font-size:13px;margin-bottom:28px}
-.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:22px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;backdrop-filter:blur(8px);box-shadow:0 0 24px rgba(84,214,255,.06) inset}
-.card .n{font-size:34px;font-weight:700;color:var(--cy);text-shadow:0 0 18px rgba(84,214,255,.35);line-height:1.1}
-.card .l{color:var(--dim);font-size:12px;margin-top:6px;letter-spacing:.4px}
-.chart{display:flex;align-items:flex-end;gap:10px;height:170px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:22px}
-.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative}
-.bar i{display:block;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--cy),rgba(179,107,255,.75));box-shadow:0 0 14px rgba(84,214,255,.35)}
-.bar span{font-size:10px;color:var(--dim);text-align:center;margin-top:6px;white-space:nowrap}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-ul{list-style:none;margin:0;padding:0}li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed rgba(124,140,166,.18);font-size:13px}
-li b{font-weight:500;color:var(--tx)}li span{color:var(--cy);font-variant-numeric:tabular-nums}
-.foot{margin-top:26px;color:var(--dim);font-size:12px}
-@media(max-width:720px){.cols{grid-template-columns:1fr}}
-</style></head><body><div class="wrap">
-<h1>吉娜 <em>学习看板</em></h1>
-<div class="sub">每日采集 · 去重 · 编译 · 入库　数据日期 2026-11-27</div>
-<div class="kpi">
-<div class="card"><div class="n">931</div><div class="l">今日去重条数</div></div>
-<div class="card"><div class="n">931</div><div class="l">近 1 天累计</div></div>
-<div class="card"><div class="n">5</div><div class="l">覆盖采集端</div></div>
-</div>
-<div class="chart"><div class="bar" title="2026-11-27 931 条"><i style="height:100.0%"></i><span>11-27</span></div></div>
-<div class="cols">
-<div class="card"><div class="l" style="margin:0 0 8px">今日各端命中</div><ul><li><b>cloud</b><span>464</span></li><li><b>overseas</b><span>300</span></li><li><b>company</b><span>100</span></li><li><b>local</b><span>98</span></li><li><b>odin2</b><span>60</span></li></ul></div>
-<div class="card"><div class="l" style="margin:0 0 8px">今日方向分布</div><ul><li><b>知识库</b><span>167</span></li><li><b>自动化</b><span>164</span></li><li><b>Agent编排</b><span>106</span></li><li><b>电商</b><span>86</span></li><li><b>本地部署</b><span>83</span></li><li><b>营销</b><span>80</span></li><li><b>数据抓取</b><span>63</span></li><li><b>软件开发</b><span>30</span></li><li><b>数字人</b><span>26</span></li><li><b>小红书</b><span>19</span></li></ul></div>
-</div>
-<div class="foot">自动生成 · 每天更新 · 数据源：多端技能采集 → 去重 → 编译 → 日报</div>
-</div></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学习看板</title>
+<style>
+:root{color-scheme:dark;--bg:#08090C;--panel:rgba(16,18,24,.72);--line:rgba(255,255,255,.06);--text:#E8ECF4;--secondary:#98A2B3;--muted:#5C6577;--cyan:#54D6FF;--purple:#B36BFF}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse 640px 480px at 0 0,rgba(84,214,255,.05),transparent 100%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1160px;margin:auto;padding:48px 40px 32px}h1,h2,p{margin:0}h1,h2{font-weight:500;line-height:1.2;letter-spacing:-.01em}h1{font-size:20px}h2{font-size:15px}.topbar,.brand,.status,.section-head,.rank-label,.footer{display:flex;align-items:center}.topbar,.section-head,.rank-label,.footer{justify-content:space-between;gap:16px}.topbar{margin-bottom:48px}.brand{gap:16px}.mark{width:24px;height:24px;color:var(--secondary)}.label{font-size:12px;letter-spacing:.02em;color:var(--secondary)}.date{font-size:13px;color:var(--secondary);text-align:right}.status{gap:8px;font-size:12px;color:var(--secondary)}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}.kpis{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-bottom:32px}.panel{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.panel:before{content:"";position:absolute;top:0;left:16px;right:16px;height:1px;background:rgba(255,255,255,.04)}.kpi{padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}.value{text-align:right;font-size:28px;line-height:1.2;letter-spacing:-.01em;font-weight:500}.primary .value{font-size:44px;color:var(--cyan)}.kpi-bottom{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.hint{font-size:12px;color:var(--secondary)}.trend{padding:24px;margin-bottom:32px}.section-head{align-items:flex-start;margin-bottom:24px}.section-head p{margin-top:8px}.section-index{font-size:12px;color:var(--muted);letter-spacing:.02em}.chart{width:100%;height:auto;display:block;overflow:visible}.chart text{font:12px system-ui,sans-serif;fill:var(--secondary);font-variant-numeric:tabular-nums}.chart .tick{text-anchor:end}.chart .grid{stroke:rgba(255,255,255,.06);stroke-width:1}.lower{display:grid;grid-template-columns:1fr 1fr;gap:16px}.distribution{padding:24px}.ranks{list-style:none;margin:0;padding:0;display:grid;gap:24px}.rank-label{font-size:13px;margin-bottom:8px}.rank-name{display:flex;align-items:center;gap:16px;min-width:0}.rank-order{color:var(--muted);font-size:12px;min-width:16px;text-align:right}.rank-value{color:var(--text);text-align:right}.track{height:4px;background:rgba(255,255,255,.04);border-radius:12px;overflow:hidden}.bar{height:100%;background:#98A2B3;border-radius:12px;opacity:.64}.ranks li:first-child .bar{opacity:1}.distribution .hint{margin-top:24px}.footer{margin-top:32px;font-size:12px;color:var(--secondary)}.enter{animation:enter 400ms ease-out both;animation-delay:var(--delay,0ms)}@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.enter{animation:none}}@media(max-width:759px){main{padding:32px 20px}.topbar{margin-bottom:32px;align-items:flex-start}.brand{gap:8px;flex-wrap:wrap}.brand .date{width:100%;text-align:left;padding-left:32px}.status{white-space:nowrap}.kpis,.lower{grid-template-columns:1fr}.kpi{min-height:0}.section-head{gap:8px}.trend,.distribution,.kpi{padding:24px}.footer{align-items:flex-start;flex-direction:column;gap:8px}.chart text{font-size:12px}.section-index{display:none}}
+</style>
+</head>
+<body>
+<main>
+ <header class="topbar enter"><div class="brand"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v4H4zM14 15h6v4h-6z" fill="none" stroke="currentColor" stroke-width="1"/></svg><h1>学习看板</h1><time id="latest-date" class="date">2026-11-27</time></div><div class="status"><span class="dot" aria-hidden="true"></span><span id="source-status" role="status">读取数据中</span></div></header>
+ <section class="kpis" aria-label="学习概览">
+  <article class="panel kpi primary enter" style="--delay:40ms"><h2 class="label">今日去重总数</h2><div class="kpi-bottom"><span class="hint">最新记录 · 去重后</span><p id="total" class="value">931</p></div></article>
+  <article class="panel kpi enter" style="--delay:80ms"><h2 class="label">近 14 天累计</h2><p id="sum" class="value">1,343</p><p id="coverage" class="hint">已有 2 天记录</p></article>
+  <article class="panel kpi enter" style="--delay:120ms"><h2 class="label">覆盖端数量</h2><p id="ends-count" class="value">5</p><p class="hint">最新记录中的活跃来源</p></article>
+ </section>
+ <section class="panel trend enter" style="--delay:160ms" aria-labelledby="trend-title"><div class="section-head"><div><h2 id="trend-title">学习的节奏</h2><p class="label">近 14 天 · 每日去重总量</p></div><span class="section-index">01 / 趋势</span></div><svg id="trend-chart" class="chart" viewBox="0 0 960 256" role="img" aria-label="近14天每日去重总量趋势"></svg><p class="hint" id="chart-note">缺失日期留空，不按零计入。</p></section>
+ <div class="lower">
+  <section class="panel distribution enter" style="--delay:200ms" aria-labelledby="ends-title"><div class="section-head"><div><h2 id="ends-title">来源分布</h2><p class="label">端侧记录 · 按数量排序</p></div><span class="section-index">02 / 来源</span></div><ol id="ends" class="ranks"></ol><p class="hint">各端可能重叠，数量不相加；条长相对于最高项。</p></section>
+  <section class="panel distribution enter" style="--delay:240ms" aria-labelledby="dirs-title"><div class="section-head"><div><h2 id="dirs-title">方向分布</h2><p class="label">关注所在 · TOP 8</p></div><span class="section-index">03 / 方向</span></div><ol id="dirs" class="ranks"></ol><p class="hint" id="dirs-note"></p></section>
+ </div>
+ <footer class="footer enter" style="--delay:280ms"><span>每一次积累，都有迹可循。</span><span id="footer-note">以最新记录为基准 · 近 14 个自然日</span></footer>
+</main>
+<script>
+'use strict';
+const fallback=[{"date":"2026-11-27","total":931,"ends":{"cloud":464,"overseas":300,"company":100,"local":98,"odin2":60},"dirs":{"知识库":80,"自动化":27,"软件开发":15,"自我学习":14,"生图工作流":10,"客服":8,"数据抓取":6,"电商":5,"数字人":4,"Agent编排":3}},{"date":"2026-11-26","total":412,"ends":{"cloud":204,"overseas":140,"company":68},"dirs":{"知识库":40,"自动化":22,"软件开发":19}}];
+const names={cloud:'云端',overseas:'海外端',company:'公司端',local:'本地端',odin2:'Odin 2'};
+const num=n=>n.toLocaleString('zh-CN');
+const el=id=>document.getElementById(id);
+function valid(data){const map=o=>o&&typeof o==='object'&&!Array.isArray(o)&&Object.values(o).every(n=>Number.isFinite(n)&&n>=0);return Array.isArray(data)&&data.length>0&&data.every(r=>r&&/^\d{4}-\d{2}-\d{2}$/.test(r.date)&&Number.isFinite(Date.parse(r.date))&&new Date(r.date).toISOString().slice(0,10)===r.date&&Number.isFinite(r.total)&&r.total>=0&&map(r.ends)&&map(r.dirs))&&new Set(data.map(r=>r.date)).size===data.length;}
+function ranks(id,values,limit=Infinity){const sorted=Object.entries(values).sort((a,b)=>b[1]-a[1]).slice(0,limit),max=sorted[0]?.[1]||1;el(id).replaceChildren(...sorted.map(([name,value],i)=>{const li=document.createElement('li'),label=document.createElement('div'),left=document.createElement('span'),order=document.createElement('span'),title=document.createElement('span'),count=document.createElement('span'),track=document.createElement('div'),bar=document.createElement('div');label.className='rank-label';left.className='rank-name';order.className='rank-order';order.textContent=String(i+1).padStart(2,'0');title.textContent=id==='ends'?(names[name]||name):name;count.className='rank-value';count.textContent=num(value);left.append(order,title);label.append(left,count);track.className='track';bar.className='bar';bar.style.width=`${value/max*100}%`;track.setAttribute('aria-hidden','true');track.append(bar);li.append(label,track);return li;}));if(!sorted.length){const li=document.createElement('li');li.textContent='暂无记录';el(id).append(li);}}
+function chart(days){const svg=el('trend-chart'),ns='http://www.w3.org/2000/svg';svg.replaceChildren();const add=(tag,attrs={},text,parent=svg)=>{const node=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,v));if(text!==undefined)node.textContent=text;parent.append(node);return node;};add('title',{},'近14天每日去重总量；缺失日期留空');add('desc',{},days.map(d=>`${d.date}：${d.row?d.row.total:'无记录'}`).join('；'));const defs=add('defs'),gradient=add('linearGradient',{id:'area',x1:0,y1:0,x2:0,y2:1},undefined,defs);add('stop',{offset:'0%','stop-color':'#54D6FF','stop-opacity':'.16'},undefined,gradient);add('stop',{offset:'65%','stop-color':'#B36BFF','stop-opacity':'.05'},undefined,gradient);add('stop',{offset:'100%','stop-color':'#B36BFF','stop-opacity':'0'},undefined,gradient);const max=Math.max(100,...days.map(d=>d.row?.total||0)),ceiling=Math.ceil(max/100)*100,x=i=>56+i*880/13,y=v=>208-v/ceiling*176;for(let i=0;i<3;i++){const v=ceiling*i/2;add('line',{x1:56,x2:936,y1:y(v),y2:y(v),class:'grid'});add('text',{x:40,y:y(v)+4,class:'tick'},num(v));}let segment=[];const flush=()=>{if(!segment.length)return;const path=segment.map((p,i)=>`${i?'L':'M'}${p[0]},${p[1]}`).join(' ');add('path',{d:`${path} L${segment.at(-1)[0]},208 L${segment[0][0]},208 Z`,fill:'url(#area)'});add('path',{d:path,fill:'none',stroke:'#54D6FF','stroke-width':2,'stroke-linecap':'round','stroke-linejoin':'round'});segment.forEach(([px,py,value])=>{const dot=add('circle',{cx:px,cy:py,r:3,fill:'#54D6FF'});add('title',{},num(value),dot);});segment=[];};days.forEach((d,i)=>{if(d.row)segment.push([x(i),y(d.row.total),d.row.total]);else flush();});flush();[0,3,6,9,13].forEach(i=>add('text',{x:x(i),y:240,'text-anchor':i===0?'start':i===13?'end':'middle'},days[i].date.slice(5).replace('-','/')));}
+function render(data,source){data=[...data].sort((a,b)=>b.date.localeCompare(a.date));const latest=data[0],anchor=Date.parse(latest.date+'T00:00:00Z'),byDate=new Map(data.map(r=>[r.date,r])),days=Array.from({length:14},(_,i)=>{const date=new Date(anchor-(13-i)*86400000).toISOString().slice(0,10);return{date,row:byDate.get(date)};}),records=days.filter(d=>d.row);el('latest-date').textContent=latest.date;el('latest-date').dateTime=latest.date;el('total').textContent=num(latest.total);el('sum').textContent=num(records.reduce((s,d)=>s+d.row.total,0));el('coverage').textContent=`已有 ${records.length} 天记录 / 14 天`;el('ends-count').textContent=num(Object.values(latest.ends).filter(n=>n>0).length);el('source-status').textContent=source;el('dirs-note').textContent=`共 ${Object.keys(latest.dirs).length} 个方向，展示前 ${Math.min(8,Object.keys(latest.dirs).length)} 项。`;el('chart-note').textContent=`${days[0].date} — ${latest.date} · 缺失日期留空，不按零计入。`;ranks('ends',latest.ends);ranks('dirs',latest.dirs,8);chart(days);}
+render(fallback,'内嵌示例');
+(async()=>{try{const response=await fetch('data.json',{cache:'no-store',signal:AbortSignal.timeout(5000)});if(!response.ok)throw new Error('数据读取失败');const data=await response.json();if(!valid(data))throw new Error('数据格式无效');render(data,'数据已更新');}catch{el('source-status').textContent='内嵌示例';}})();
+</script>
+</body>
+</html>
