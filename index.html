@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吉娜学习看板</title><style>
+:root{--bg:#070B12;--panel:rgba(18,26,40,.72);--line:rgba(84,214,255,.18);--cy:#54D6FF;--pu:#B36BFF;--tx:#DCE7F5;--dim:#7C8CA6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,rgba(84,214,255,.16),transparent 60%),radial-gradient(900px 500px at 90% 0%,rgba(179,107,255,.14),transparent 55%),var(--bg);color:var(--tx);font:15px/1.6 -apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
+.wrap{max-width:1040px;margin:0 auto;padding:36px 20px 64px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--cy)}
+.sub{color:var(--dim);font-size:13px;margin-bottom:28px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;backdrop-filter:blur(8px);box-shadow:0 0 24px rgba(84,214,255,.06) inset}
+.card .n{font-size:34px;font-weight:700;color:var(--cy);text-shadow:0 0 18px rgba(84,214,255,.35);line-height:1.1}
+.card .l{color:var(--dim);font-size:12px;margin-top:6px;letter-spacing:.4px}
+.chart{display:flex;align-items:flex-end;gap:10px;height:170px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:22px}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative}
+.bar i{display:block;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--cy),rgba(179,107,255,.75));box-shadow:0 0 14px rgba(84,214,255,.35)}
+.bar span{font-size:10px;color:var(--dim);text-align:center;margin-top:6px;white-space:nowrap}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+ul{list-style:none;margin:0;padding:0}li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed rgba(124,140,166,.18);font-size:13px}
+li b{font-weight:500;color:var(--tx)}li span{color:var(--cy);font-variant-numeric:tabular-nums}
+.foot{margin-top:26px;color:var(--dim);font-size:12px}
+@media(max-width:720px){.cols{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>吉娜 <em>学习看板</em></h1>
+<div class="sub">每日采集 · 去重 · 编译 · 入库　数据日期 2026-11-27</div>
+<div class="kpi">
+<div class="card"><div class="n">931</div><div class="l">今日去重条数</div></div>
+<div class="card"><div class="n">931</div><div class="l">近 1 天累计</div></div>
+<div class="card"><div class="n">5</div><div class="l">覆盖采集端</div></div>
+</div>
+<div class="chart"><div class="bar" title="2026-11-27 931 条"><i style="height:100.0%"></i><span>11-27</span></div></div>
+<div class="cols">
+<div class="card"><div class="l" style="margin:0 0 8px">今日各端命中</div><ul><li><b>cloud</b><span>464</span></li><li><b>overseas</b><span>300</span></li><li><b>company</b><span>100</span></li><li><b>local</b><span>98</span></li><li><b>odin2</b><span>60</span></li></ul></div>
+<div class="card"><div class="l" style="margin:0 0 8px">今日方向分布</div><ul><li><b>知识库</b><span>167</span></li><li><b>自动化</b><span>164</span></li><li><b>Agent编排</b><span>106</span></li><li><b>电商</b><span>86</span></li><li><b>本地部署</b><span>83</span></li><li><b>营销</b><span>80</span></li><li><b>数据抓取</b><span>63</span></li><li><b>软件开发</b><span>30</span></li><li><b>数字人</b><span>26</span></li><li><b>小红书</b><span>19</span></li></ul></div>
+</div>
+<div class="foot">自动生成 · 每天更新 · 数据源：多端技能采集 → 去重 → 编译 → 日报</div>
+</div></body></html>
